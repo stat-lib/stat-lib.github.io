@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T15:56:00+00:00",
+  "generated_at": "2026-11-30T16:52:40+00:00",
   "statlib_sha": "8c95743db43600d829d675bf3f8675be65e1ef10",
   "todos": [
     {
@@ -79,7 +79,6 @@
     "repository": "stat-lib/statlib",
     "window": "52 weeks",
     "week_starts": [
-      1764460800,
       1765065600,
       1765670400,
       1766275200,
@@ -130,7 +129,8 @@
       1793491200,
       1794096000,
       1794700800,
-      1795305600
+      1795305600,
+      1795910400
     ],
     "people": [
       {
@@ -143,12 +143,6 @@
         "comments": 2,
         "opened": 13,
         "weeks": [
-          {
-            "w": 1764460800,
-            "commits": 0,
-            "comments": 0,
-            "opened": 0
-          },
           {
             "w": 1765065600,
             "commits": 0,
@@ -454,6 +448,12 @@
             "commits": 2,
             "comments": 0,
             "opened": 0
+          },
+          {
+            "w": 1795910400,
+            "commits": 0,
+            "comments": 0,
+            "opened": 0
           }
         ],
         "total": 78
@@ -468,12 +468,6 @@
         "comments": 9,
         "opened": 7,
         "weeks": [
-          {
-            "w": 1764460800,
-            "commits": 0,
-            "comments": 0,
-            "opened": 0
-          },
           {
             "w": 1765065600,
             "commits": 0,
@@ -779,6 +773,12 @@
             "commits": 0,
             "comments": 0,
             "opened": 0
+          },
+          {
+            "w": 1795910400,
+            "commits": 0,
+            "comments": 0,
+            "opened": 0
           }
         ],
         "total": 52
@@ -793,12 +793,6 @@
         "comments": 15,
         "opened": 4,
         "weeks": [
-          {
-            "w": 1764460800,
-            "commits": 0,
-            "comments": 0,
-            "opened": 0
-          },
           {
             "w": 1765065600,
             "commits": 0,
@@ -1104,6 +1098,12 @@
             "commits": 0,
             "comments": 0,
             "opened": 0
+          },
+          {
+            "w": 1795910400,
+            "commits": 0,
+            "comments": 0,
+            "opened": 0
           }
         ],
         "total": 23
@@ -1118,12 +1118,6 @@
         "comments": 3,
         "opened": 9,
         "weeks": [
-          {
-            "w": 1764460800,
-            "commits": 0,
-            "comments": 0,
-            "opened": 0
-          },
           {
             "w": 1765065600,
             "commits": 0,
@@ -1429,6 +1423,12 @@
             "commits": 0,
             "comments": 0,
             "opened": 0
+          },
+          {
+            "w": 1795910400,
+            "commits": 0,
+            "comments": 0,
+            "opened": 0
           }
         ],
         "total": 17
@@ -1443,12 +1443,6 @@
         "comments": 5,
         "opened": 8,
         "weeks": [
-          {
-            "w": 1764460800,
-            "commits": 0,
-            "comments": 0,
-            "opened": 0
-          },
           {
             "w": 1765065600,
             "commits": 0,
@@ -1754,6 +1748,12 @@
             "commits": 0,
             "comments": 0,
             "opened": 0
+          },
+          {
+            "w": 1795910400,
+            "commits": 0,
+            "comments": 0,
+            "opened": 0
           }
         ],
         "total": 17
@@ -1768,12 +1768,6 @@
         "comments": 0,
         "opened": 13,
         "weeks": [
-          {
-            "w": 1764460800,
-            "commits": 0,
-            "comments": 0,
-            "opened": 0
-          },
           {
             "w": 1765065600,
             "commits": 0,
@@ -2079,6 +2073,12 @@
             "commits": 0,
             "comments": 0,
             "opened": 0
+          },
+          {
+            "w": 1795910400,
+            "commits": 0,
+            "comments": 0,
+            "opened": 0
           }
         ],
         "total": 13
@@ -2093,12 +2093,6 @@
         "comments": 3,
         "opened": 0,
         "weeks": [
-          {
-            "w": 1764460800,
-            "commits": 0,
-            "comments": 0,
-            "opened": 0
-          },
           {
             "w": 1765065600,
             "commits": 0,
@@ -2401,6 +2395,12 @@
           },
           {
             "w": 1795305600,
+            "commits": 0,
+            "comments": 0,
+            "opened": 0
+          },
+          {
+            "w": 1795910400,
             "commits": 0,
             "comments": 0,
             "opened": 0
@@ -2419,12 +2419,6 @@
         "opened": 2,
         "weeks": [
           {
-            "w": 1764460800,
-            "commits": 0,
-            "comments": 0,
-            "opened": 0
-          },
-          {
             "w": 1765065600,
             "commits": 0,
             "comments": 0,
@@ -2729,6 +2723,12 @@
             "commits": 0,
             "comments": 0,
             "opened": 0
+          },
+          {
+            "w": 1795910400,
+            "commits": 0,
+            "comments": 0,
+            "opened": 0
           }
         ],
         "total": 2
@@ -2743,12 +2743,6 @@
         "comments": 0,
         "opened": 1,
         "weeks": [
-          {
-            "w": 1764460800,
-            "commits": 0,
-            "comments": 0,
-            "opened": 0
-          },
           {
             "w": 1765065600,
             "commits": 0,
@@ -3054,6 +3048,12 @@
             "commits": 0,
             "comments": 0,
             "opened": 0
+          },
+          {
+            "w": 1795910400,
+            "commits": 0,
+            "comments": 0,
+            "opened": 0
           }
         ],
         "total": 2
@@ -3068,12 +3068,6 @@
         "comments": 2,
         "opened": 0,
         "weeks": [
-          {
-            "w": 1764460800,
-            "commits": 0,
-            "comments": 0,
-            "opened": 0
-          },
           {
             "w": 1765065600,
             "commits": 0,
@@ -3379,6 +3373,12 @@
             "commits": 0,
             "comments": 0,
             "opened": 0
+          },
+          {
+            "w": 1795910400,
+            "commits": 0,
+            "comments": 0,
+            "opened": 0
           }
         ],
         "total": 2
@@ -3393,12 +3393,6 @@
         "comments": 0,
         "opened": 2,
         "weeks": [
-          {
-            "w": 1764460800,
-            "commits": 0,
-            "comments": 0,
-            "opened": 0
-          },
           {
             "w": 1765065600,
             "commits": 0,
@@ -3701,6 +3695,12 @@
           },
           {
             "w": 1795305600,
+            "commits": 0,
+            "comments": 0,
+            "opened": 0
+          },
+          {
+            "w": 1795910400,
             "commits": 0,
             "comments": 0,
             "opened": 0
@@ -3719,12 +3719,6 @@
         "opened": 1,
         "weeks": [
           {
-            "w": 1764460800,
-            "commits": 0,
-            "comments": 0,
-            "opened": 0
-          },
-          {
             "w": 1765065600,
             "commits": 0,
             "comments": 0,
@@ -4026,6 +4020,12 @@
           },
           {
             "w": 1795305600,
+            "commits": 0,
+            "comments": 0,
+            "opened": 0
+          },
+          {
+            "w": 1795910400,
             "commits": 0,
             "comments": 0,
             "opened": 0
