@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import html
 import re
 from pathlib import Path
@@ -20,7 +21,7 @@ PAGES = {
 }
 
 NAV = [
-    ("index.html", "About", "index"),
+    ("/", "About", "index"),
     ("tutorial/index.html", "Tutorial", None),
     ("roadmap.html", "Roadmap", "roadmap"),
     ("todos.html", "TODOs", "todos"),
@@ -91,6 +92,18 @@ def render_inline(source: str) -> str:
         attrs = ""
         if href.startswith(("http://", "https://")):
             attrs = ' target="_blank" rel="noopener"'
+        community_icons = {
+            "https://join.slack.com/": "slack.svg",
+            "https://leanprover.zulipchat.com/": "zulip.svg",
+        }
+        for prefix, icon in community_icons.items():
+            if href.startswith(prefix):
+                attrs += ' class="community-link"'
+                label = (
+                    f'<img src="images/community/{icon}" alt="" '
+                    f'width="20" height="20" class="community-icon"> {label}'
+                )
+                break
         return f'<a href="{href}"{attrs}>{label}</a>'
 
     source = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", link, source)
@@ -286,7 +299,7 @@ def nav_html(active_key: str) -> str:
     return "\n".join(
         [
             "<nav>",
-            '  <a href="index.html" class="brand">Statlib</a>',
+            '  <a href="/" class="brand">Statlib</a>',
             '  <div class="links">',
             *links,
             "  </div>",
@@ -309,9 +322,19 @@ def render_page(page_key: str, meta: dict[str, str], body_html: str) -> str:
     ]
     if description:
         head.append(f'<meta name="description" content="{html.escape(description)}">')
+    if page_key == "index":
+        head.extend([
+            '<link rel="canonical" href="https://stat-lib.github.io/">',
+            '<script>',
+            '  if (window.location.pathname === "/index.html") {',
+            '    window.location.replace("/" + window.location.search + window.location.hash);',
+            '  }',
+            '</script>',
+        ])
+    css_version = hashlib.sha256((ROOT / "site.css").read_bytes()).hexdigest()[:12]
     head.extend(
         [
-            '<link rel="stylesheet" href="site.css?v=20261001-activity">',
+            f'<link rel="stylesheet" href="site.css?v={css_version}">',
             "</head>",
             '<body class="site-page">',
             "",

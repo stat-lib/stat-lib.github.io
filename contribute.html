@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contributing to Statlib</title>
-<link rel="stylesheet" href="site.css?v=20261001-activity">
+<link rel="stylesheet" href="site.css?v=99cae62aed6d">
 </head>
 <body class="site-page">
 
 <!-- Generated from content/*.md by tools/build_site.py. Edit Markdown source, not this file. -->
 <nav>
-  <a href="index.html" class="brand">Statlib</a>
+  <a href="/" class="brand">Statlib</a>
   <div class="links">
-    <a href="index.html">About</a>
+    <a href="/">About</a>
     <a href="tutorial/index.html">Tutorial</a>
     <a href="roadmap.html">Roadmap</a>
     <a href="todos.html">TODOs</a>
@@ -24,7 +24,7 @@
 <main>
   <div class="wrap">
     <h1>Contributing to Statlib</h1>
-    <p>Thank you for your interest in contributing to <a href="https://github.com/stat-lib/statlib" target="_blank" rel="noopener">Statlib</a>! Whether you are a statistician new to Lean, a Lean expert curious about statistics, or a CS / AI researcher interested in formalization tools, we are building with you. If anything in this document is unclear, please ask on the <a href="https://leanprover.zulipchat.com/#narrow/channel/611809-Statlib" target="_blank" rel="noopener">Statlib Zulip channel</a>.</p>
+    <p>Thank you for your interest in contributing to <a href="https://github.com/stat-lib/statlib" target="_blank" rel="noopener">Statlib</a>! Whether you are a statistician new to Lean, a Lean expert curious about statistics, or a CS / AI researcher interested in formalization tools, we are building with you. If anything in this document is unclear, please ask on the <a href="https://leanprover.zulipchat.com/#narrow/channel/611809-Statlib" target="_blank" rel="noopener" class="community-link"><img src="images/community/zulip.svg" alt="" width="20" height="20" class="community-icon"> Statlib Zulip channel</a>.</p>
     <h2 id="contents">Contents</h2>
     <ul>
     <li><a href="#about-statlib">About Statlib</a></li>
@@ -50,10 +50,10 @@
     <h2 id="how-to-contribute">How to contribute</h2>
     <p>You are welcome to contribute in any way you see fit and have the most fun with.</p>
     <ul>
-    <li><strong>Propose something with a design doc.</strong> Open <a href="https://github.com/stat-lib/statlib/issues/new/choose" target="_blank" rel="noopener">a GitHub issue</a> with a short design doc that explains the core mathematics (key definitions, main theorems, and the level of generality) and the planned code (how definitions will be represented in Lean, which Mathlib APIs they build on, and where they will live in Statlib). Then share it in the <a href="https://leanprover.zulipchat.com/#narrow/channel/611809-Statlib" target="_blank" rel="noopener">Statlib Zulip channel</a> so others can question and challenge the design early. We will settle scope and placement together before you invest heavily in code.</li>
+    <li><strong>Propose something with a design doc.</strong> Open <a href="https://github.com/stat-lib/statlib/issues/new/choose" target="_blank" rel="noopener">a GitHub issue</a> with a short design doc that explains the core mathematics (key definitions, main theorems, and the level of generality) and the planned code (how definitions will be represented in Lean, which Mathlib APIs they build on, and where they will live in Statlib). Then share it in the <a href="https://leanprover.zulipchat.com/#narrow/channel/611809-Statlib" target="_blank" rel="noopener" class="community-link"><img src="images/community/zulip.svg" alt="" width="20" height="20" class="community-icon"> Statlib Zulip channel</a> so others can question and challenge the design early. We will settle scope and placement together before you invest heavily in code.</li>
     <li><strong>Submit a pull request.</strong> If you already have code you think fits Statlib, <a href="https://github.com/stat-lib/statlib/pulls" target="_blank" rel="noopener">open a PR</a> directly. See <a href="#submitting-a-pull-request">Submitting a pull request</a> for what we expect.</li>
-    <li><strong>Join an active working group.</strong> Browse the working group topics in the <a href="https://leanprover.zulipchat.com/#narrow/channel/611809-Statlib" target="_blank" rel="noopener">Statlib Zulip channel</a>.</li>
-    <li><strong>Discuss.</strong> Join the <a href="https://leanprover.zulipchat.com/#narrow/channel/611809-Statlib" target="_blank" rel="noopener">Statlib Zulip channel</a>; there are open questions you may be able to help with.</li>
+    <li><strong>Join an active working group.</strong> Browse the working group topics in the <a href="https://leanprover.zulipchat.com/#narrow/channel/611809-Statlib" target="_blank" rel="noopener" class="community-link"><img src="images/community/zulip.svg" alt="" width="20" height="20" class="community-icon"> Statlib Zulip channel</a>.</li>
+    <li><strong>Discuss.</strong> Join the <a href="https://leanprover.zulipchat.com/#narrow/channel/611809-Statlib" target="_blank" rel="noopener" class="community-link"><img src="images/community/zulip.svg" alt="" width="20" height="20" class="community-icon"> Statlib Zulip channel</a>; there are open questions you may be able to help with.</li>
     </ul>
     <p>Project maintainers or leaders may use blueprints, GitHub project dashboards, or GitHub issues to maintain a project, claim or disclaim tasks, and coordinate through Zulip.</p>
     <p>New to Lean? See the official <a href="https://lean-lang.org/install/" target="_blank" rel="noopener">Lean installation instructions</a>.</p>
@@ -78,7 +78,7 @@
     </ul>
     <p>Therefore, for any PR to Statlib, the contributor is expected to be able to honestly state:</p>
     <p><em>I have read and understood every line of code in this PR. I take responsibility for its correctness, style, and fit with the surrounding library. If a reviewer raises a question, I can answer it without re-running the AI tool.</em></p>
-    <p>For background, see the Mathlib Zulip discussion <a href="https://leanprover.zulipchat.com/#narrow/channel/287929-mathlib4/topic/What.20to.20do.20with.20.22slop.22.20PRs/with/576166954" target="_blank" rel="noopener">#mathlib4 &gt; What to do with &quot;slop&quot; PRs</a>.</p>
+    <p>For background, see the Mathlib Zulip discussion <a href="https://leanprover.zulipchat.com/#narrow/channel/287929-mathlib4/topic/What.20to.20do.20with.20.22slop.22.20PRs/with/576166954" target="_blank" rel="noopener" class="community-link"><img src="images/community/zulip.svg" alt="" width="20" height="20" class="community-icon"> #mathlib4 &gt; What to do with &quot;slop&quot; PRs</a>.</p>
     <h2 id="working-with-us-across-fields">Working with us across fields</h2>
     <p>How best should we formalize statistics in Lean, and what does the future of research look like as formalization matures? We are an experimental library and welcome researchers from all areas to propose projects of many kinds: computer science projects, dataset-building efforts, automatic theorem-proving tools, and research on human-AI collaboration. This is a space to experiment with what research, education, and related work may look like in the future.</p>
     <h2 id="style-and-documentation">Style and documentation</h2>
