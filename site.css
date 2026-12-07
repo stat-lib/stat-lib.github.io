@@ -47,7 +47,7 @@ body.site-page {
 }
 
 .site-page a[href^="https://join.slack.com/"]::before {
-  background-image: url("images/community/slack.png");
+  background-image: url("images/community/slack.svg");
 }
 
 .site-page a[href^="https://leanprover.zulipchat.com/"]::before {
