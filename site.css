@@ -26,6 +26,34 @@ body.site-page {
 .site-page a:hover { color: var(--muted); }
 .site-page button { font: inherit; }
 
+/* Keep community icons and their accessible text labels together. */
+.site-page a[href^="https://join.slack.com/"],
+.site-page a[href^="https://leanprover.zulipchat.com/"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  vertical-align: baseline;
+}
+
+.site-page a[href^="https://join.slack.com/"]::before,
+.site-page a[href^="https://leanprover.zulipchat.com/"]::before {
+  content: "";
+  display: block;
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  background: center / contain no-repeat;
+}
+
+.site-page a[href^="https://join.slack.com/"]::before {
+  background-image: url("images/community/slack.svg");
+}
+
+.site-page a[href^="https://leanprover.zulipchat.com/"]::before {
+  background-image: url("images/community/zulip.svg");
+}
+
 .site-page .wrap,
 .site-page > h1,
 .site-page > p.intro,
